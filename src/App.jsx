@@ -10,7 +10,7 @@ function App() {
 
   // Funções de ação
   function handleResult() {
-    const calculatedResult = a1 - b1 - a1 * 0.3 - 30;
+    const calculatedResult = a1 - b1 - a1 * 0.4 - 40;
     setResult(calculatedResult);
   }
 
